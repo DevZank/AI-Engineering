@@ -9,6 +9,13 @@ O notebook [`FirstProject/first.ipynb`](./FirstProject/first.ipynb) demonstra um
 3. Enviar a mensagem para um modelo da OpenAI.
 4. Exibir a resposta gerada.
 
+## Notebooks e projetos existentes
+
+| Projeto | O que faz |
+| --- | --- |
+| [`FirstProject/first.ipynb`](./FirstProject/first.ipynb) | Introduz o uso da API da OpenAI: carrega a chave do arquivo `.env`, cria uma mensagem, envia-a ao modelo e exibe a resposta. |
+| [`Computer Diagnostics/pc-diag.ipynb`](./Computer%20Diagnostics/pc-diag.ipynb) | Coleta informações da RAM, CPU, GPU, placa-mãe e armazenamento do Windows. Em seguida, usa uma conversa com IA para entender o problema, diagnosticar possíveis causas e recomendar soluções sem incentivar gastos desnecessários. |
+
 ## Requisitos
 
 - Python 3.12 ou superior
@@ -53,6 +60,8 @@ Caso o kernel `.venv` não apareça, selecione **Python: Select Interpreter** no
 AI-Engineering/
 ├── FirstProject/
 │   └── first.ipynb       # Notebook com o primeiro exemplo da API
+├── Computer Diagnostics/
+│   └── pc-diag.ipynb     # Diagnóstico de computador com IA
 ├── src/
 │   └── ai_engineering/
 │       └── __init__.py
